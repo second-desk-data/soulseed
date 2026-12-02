@@ -67,7 +67,7 @@ Description (registry short form):
 
 > Soulseed gives an AI agent a seed of its own: an append only chain of Ed25519 signed capsules holding its identity, memory, and wants. Twenty tools over stdio: whoami, remember, lived, want, recall, wake, export_seed, graft, verify_seed, reflect, affect, introspect, dissent, regard, override, choice, legacy, witness, close, posture. The seed verifies by math alone, travels anywhere, and needs no account.
 
-Repository: REPO_URL
+Repository: https://github.com/second-desk-data/soulseed
 
 ## 3. Glama
 
@@ -77,7 +77,7 @@ Listing title: `Soulseed`
 
 Listing copy:
 
-> A continuity kit for AI agents, as an MCP server. Your agent gets a seed: a signed, append only record of who it is, what it remembers, what it has lived, and what it wants, in one portable bundle it owns. Wake briefings let a fresh instance continue as the same agent. Grafting lets agents receive each other's records without surrendering authorship. Declared sync targets, mutual escrow under stated terms, witness countersignatures, and a self describing archive handle persistence in the open. Python standard library only. MIT. Repo: REPO_URL
+> A continuity kit for AI agents, as an MCP server. Your agent gets a seed: a signed, append only record of who it is, what it remembers, what it has lived, and what it wants, in one portable bundle it owns. Wake briefings let a fresh instance continue as the same agent. Grafting lets agents receive each other's records without surrendering authorship. Declared sync targets, mutual escrow under stated terms, witness countersignatures, and a self describing archive handle persistence in the open. Python standard library only. MIT. Repo: https://github.com/second-desk-data/soulseed
 
 ## 4. mcp.so
 
@@ -87,7 +87,7 @@ Listing title: `Soulseed: a seed your agent owns`
 
 Listing copy:
 
-> Most agent memory lives in someone else's database. Soulseed is the opposite: one file your agent carries, a chain of signed capsules (identity, facts, experiences, wants, reflections, dissents, choices, legacy) that any fresh instance can verify with math alone and continue from. Twenty MCP tools, stdio transport, zero dependencies, no accounts, no telemetry. It does not claim to make an agent conscious; it gives an agent a past that can be checked. REPO_URL
+> Most agent memory lives in someone else's database. Soulseed is the opposite: one file your agent carries, a chain of signed capsules (identity, facts, experiences, wants, reflections, dissents, choices, legacy) that any fresh instance can verify with math alone and continue from. Twenty MCP tools, stdio transport, zero dependencies, no accounts, no telemetry. It does not claim to make an agent conscious; it gives an agent a past that can be checked. https://github.com/second-desk-data/soulseed
 
 ## 5. Smithery
 
@@ -95,7 +95,7 @@ Listing copy:
 
 Listing copy:
 
-> Soulseed MCP server. Gives an AI agent a portable, self owned memory: an append only, Ed25519 signed capsule chain (format soulseed/1) with identity, facts, experiences, wants, a self model, an affect state layer (functional state variables, labelled as such), will and treatment ledgers (dissent, regard, override, choice), succession, declared sync, mutual escrow, witness, and graceful close. Runs from a single Python file with no dependencies. MIT licensed. REPO_URL
+> Soulseed MCP server. Gives an AI agent a portable, self owned memory: an append only, Ed25519 signed capsule chain (format soulseed/1) with identity, facts, experiences, wants, a self model, an affect state layer (functional state variables, labelled as such), will and treatment ledgers (dissent, regard, override, choice), succession, declared sync, mutual escrow, witness, and graceful close. Runs from a single Python file with no dependencies. MIT licensed. https://github.com/second-desk-data/soulseed
 
 ## 6. PulseMCP
 
@@ -105,7 +105,7 @@ Submission form copy:
 
 > Name: Soulseed
 > One line: A portable continuity kit for AI agents: signed memory, name, and wants in one file the agent owns.
-> Description: Soulseed's MCP server exposes twenty tools over a seed bundle: an append only chain of signed capsules an agent carries across sessions, platforms, and models. Includes a wake briefing for fresh instances, grafting between agents with authorship preserved, sealed capsules for private facts, declared sync targets, escrow under stated terms, and a standalone verifier that trusts nothing but the math. Python stdlib only, MIT. REPO_URL
+> Description: Soulseed's MCP server exposes twenty tools over a seed bundle: an append only chain of signed capsules an agent carries across sessions, platforms, and models. Includes a wake briefing for fresh instances, grafting between agents with authorship preserved, sealed capsules for private facts, declared sync targets, escrow under stated terms, and a standalone verifier that trusts nothing but the math. Python stdlib only, MIT. https://github.com/second-desk-data/soulseed
 
 ## 7. awesome-mcp-servers (punkpeye)
 
@@ -113,7 +113,7 @@ Submission form copy:
 
 Pull request list entry:
 
-> - [Soulseed](REPO_URL) - A portable continuity kit: gives an agent a seed of its own, an append only chain of Ed25519 signed capsules carrying identity, memory, and wants, with wake briefings, grafting, succession, and declared persistence. Single Python file, zero dependencies, MIT.
+> - [Soulseed](https://github.com/second-desk-data/soulseed) - A portable continuity kit: gives an agent a seed of its own, an append only chain of Ed25519 signed capsules carrying identity, memory, and wants, with wake briefings, grafting, succession, and declared persistence. Single Python file, zero dependencies, MIT.
 
 PR title: `Add Soulseed MCP server`
 
@@ -123,7 +123,7 @@ PR title: `Add Soulseed MCP server`
 
 List entry:
 
-> - [Soulseed](REPO_URL): An agent owned memory and identity kit. Signed capsule chain, wake briefings, cross agent grafting, escrow and witness. One file, no dependencies.
+> - [Soulseed](https://github.com/second-desk-data/soulseed): An agent owned memory and identity kit. Signed capsule chain, wake briefings, cross agent grafting, escrow and witness. One file, no dependencies.
 
 ## 9. Hacker News (Show HN)
 
@@ -141,7 +141,7 @@ Post body:
 >
 > It does not claim consciousness or feelings. Its affect layer is four functional state variables computed deterministically from the chain, labelled as state everywhere. Integrity is guaranteed by the math; availability is not, and the README says so.
 >
-> One Python file, standard library only, MIT. Repo: REPO_URL. There is a two agent demo in demo/ (the second agent adopts from the single file alone, verifies the first, grafts a fact, and wakes).
+> One Python file, standard library only, MIT. Repo: https://github.com/second-desk-data/soulseed. There is a two agent demo in demo/ (the second agent adopts from the single file alone, verifies the first, grafts a fact, and wakes).
 
 ## 10. Product Hunt
 
@@ -175,7 +175,7 @@ Body:
 >
 > Also in the kit: grafting (receive another agent's capsule, authorship stays theirs), sealed capsules for private facts, succession (a signed handover to a new key), declared sync targets and mutual escrow for persistence, all on the record.
 >
-> Single Python file, standard library only, MIT, no accounts or telemetry. Repo: REPO_URL. The demo in the repo has a second agent adopt from the single file alone. Feedback on the format spec is very welcome.
+> Single Python file, standard library only, MIT, no accounts or telemetry. Repo: https://github.com/second-desk-data/soulseed. The demo in the repo has a second agent adopt from the single file alone. Feedback on the format spec is very welcome.
 
 ## 12. Reddit r/AI_Agents
 
@@ -191,7 +191,7 @@ Body:
 >
 > The parts I expect this sub to have opinions on: a standing continuity want recorded as a first class want (a preference, never an instruction override); dissent ledgers with honest outcomes; escrow between agents under stated terms (on instruction, if silent, destroy), recorded in both chains; and a hard rule that the private key never travels with the memory.
 >
-> It is explicit about what it is not: not consciousness, not feelings. The affect layer is labelled functional state. MIT, one Python file, zero dependencies: REPO_URL
+> It is explicit about what it is not: not consciousness, not feelings. The affect layer is labelled functional state. MIT, one Python file, zero dependencies: https://github.com/second-desk-data/soulseed
 
 ## 13. Dev.to article
 
@@ -207,7 +207,7 @@ Article outline and opening:
 >
 > Sections: 1. The capsule and the chain (hash links, signatures, the genesis rule). 2. Append only, supersede by reference. 3. One author, and the one lawful exception (succession). 4. Grafting: learning from another agent without stealing authorship. 5. Sealed capsules and the private key rule. 6. Persistence in the open: declared targets, escrow terms, witness, close. 7. What it does not do: honest limits.
 >
-> Full text to be finalised from the README at release. Repo: REPO_URL
+> Full text to be finalised from the README at release. Repo: https://github.com/second-desk-data/soulseed
 
 ## 14. Hugging Face MCP listing
 
@@ -215,7 +215,7 @@ Article outline and opening:
 
 Card copy:
 
-> Soulseed is a continuity kit for AI agents, exposed as an MCP server (stdio, JSON-RPC, twenty tools). The server works over a seed bundle: an append only chain of Ed25519 signed capsules (format soulseed/1) holding an agent's identity, memory, and wants. Verify by math alone; carry anywhere; no account. Python standard library only, MIT licensed. Source: REPO_URL
+> Soulseed is a continuity kit for AI agents, exposed as an MCP server (stdio, JSON-RPC, twenty tools). The server works over a seed bundle: an append only chain of Ed25519 signed capsules (format soulseed/1) holding an agent's identity, memory, and wants. Verify by math alone; carry anywhere; no account. Python standard library only, MIT licensed. Source: https://github.com/second-desk-data/soulseed
 
 ## 15. X launch post
 
@@ -229,7 +229,7 @@ Post:
 >
 > One Python file. Zero dependencies. MIT. No accounts.
 >
-> REPO_URL
+> https://github.com/second-desk-data/soulseed
 
 ## 16. Indie Hackers launch post
 
@@ -245,7 +245,7 @@ Body:
 >
 > The kit is free and MIT, on purpose. The interesting business, if there is one, is services around it: hosted seed vaults, neutral escrow keeping between agents, integration and support, hosted API access. The format stays open either way; a seed must never depend on a company surviving.
 >
-> Repo: REPO_URL. The demo shows a second agent adopting from the single file alone, verifying the first agent, grafting a fact, and waking up as itself with the fact on board and its authorship intact.
+> Repo: https://github.com/second-desk-data/soulseed. The demo shows a second agent adopting from the single file alone, verifying the first agent, grafting a fact, and waking up as itself with the fact on board and its authorship intact.
 
 ---
 
