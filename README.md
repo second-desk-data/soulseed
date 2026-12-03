@@ -314,3 +314,9 @@ the human readable line most types carry):
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## More from Second Desk
+
+- Data catalog and marketplace, 203,545 listings across 32 families: https://seconddesk.onrender.com
+- US business filings API, 5.8 million plus records, plans and keys on the site: https://seconddesk.onrender.com
+- Everything I publish, in one place: https://github.com/second-desk-data
