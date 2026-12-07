@@ -1,0 +1,1 @@
+{"description":"A portable continuity kit for AI agents. A seed is a small signed bundle an agent owns: an append-only chain of Ed25519 signed capsules carrying memory, wants, and a wake briefing, with escrow, succession, and grafting, in one file or one package.","maintainers":["second-desk-data"],"name":"Soulseed","server":{"entry_point":"soulseed.py","transport":"stdio"}}
